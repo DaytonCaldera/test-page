@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hi</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #0b1220;
+            --panel: rgba(24, 44, 83, 0.88);
+            --text: #f3f7ff;
+            --accent: #7c9eff;
+            --shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            min-height: 100%;
+            font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top, #2a4b8d 0%, #081019 45%, #02040b 100%);
+            color: var(--text);
+        }
+
+        body {
+            display: grid;
+            place-items: center;
+            padding: 2rem;
+        }
+
+        .card {
+            width: min(640px, 100%);
+            padding: 2.5rem 2rem;
+            border-radius: 28px;
+            background: var(--panel);
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(18px);
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 1rem;
+            font-size: clamp(2.25rem, 4vw, 3.5rem);
+            letter-spacing: -0.04em;
+        }
+
+        p {
+            margin: 0;
+            color: #d3d9ff;
+            line-height: 1.75;
+            font-size: 1.05rem;
+        }
+
+        .accent {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <section class="card">
+        <h1>Hi, welcome!</h1>
+        <p>Modern, clean styling with a soft glassmorphism card and subtle gradient background.</p>
+    </section>
+</body>
+</html>
